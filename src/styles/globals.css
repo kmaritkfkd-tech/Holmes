@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 혹시 기존에 적혀있던 다른 css 코드가 있다면 이 아래에 그대로 두시면 됩니다! */
